@@ -4,6 +4,14 @@
 
 面向美股长期投资者的纯 Markdown 复核模板与 SEC 申报文件速查表。所有文档均采用标准 Markdown 与待办复选框编写，可直接复制进 **Obsidian**、**Notion**、个人本地研究仓库使用，或配合在线版本打印手写、另存为 PDF。
 
+## English resources
+
+- [Thesisee official website](https://thesisee.com/)
+- [Printable investment thesis and earnings review templates](https://thesisee.com/templates/)
+- [Post-earnings review checklist for US stocks](https://thesisee.com/post-earnings-review-checklist/)
+
+[中文官网](https://thesisee.com/zh/)
+
 ---
 
 ## 目录与在线版对照
