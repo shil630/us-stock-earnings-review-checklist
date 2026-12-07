@@ -23,7 +23,7 @@
 | 投资假设与反面条件模板 | [templates/investment-hypothesis-template.md](templates/investment-hypothesis-template.md) | [在线打印版（Thesisee）](https://thesisee.com/zh/templates/#template-thesis) |
 | 财报发布后六步复核清单 | [templates/post-earnings-review-checklist.md](templates/post-earnings-review-checklist.md) | [在线打印版（Thesisee）](https://thesisee.com/zh/templates/#template-earnings) |
 | 10-K 和 10-Q 区别与阅读速查表 | [guides/10-k-vs-10-q-cheat-sheet.md](guides/10-k-vs-10-q-cheat-sheet.md) | [完整阅读指南](https://thesisee.com/zh/10-k-10-q-guide/) |
-| 财报复核与申报文件术语表（27 条） | [guides/research-glossary.md](guides/research-glossary.md) | [在线术语表](https://thesisee.com/zh/glossary/) |
+| 财报复核与申报文件术语表（28 条） | [guides/research-glossary.md](guides/research-glossary.md) | [在线术语表](https://thesisee.com/zh/glossary/) |
 
 ---
 
@@ -75,9 +75,9 @@
 
 - **官网与交互演示（免注册体验完整流程）**：<https://thesisee.com/zh/>
 - **在线可打印模板（支持另存 PDF）**：<https://thesisee.com/zh/templates/>
-- **10-K 和 10-Q 完整阅读指南**：<https://thesisee.com/zh/10-k-10-q-guide/>
-- **真实美股复核案例（TSLA 2026 Q3 10-Q）**：<https://thesisee.com/zh/tsla-research-case/>
-- **如何与笔记/表格或通用 AI 对话搭配使用**：[对比笔记或表格](https://thesisee.com/zh/thesisee-vs-notes/) · [对比通用 AI 对话](https://thesisee.com/zh/thesisee-vs-ai-chat/)
+- **SEC 指南与核验方法**：[10-K 与 10-Q 指南](https://thesisee.com/zh/10-k-10-q-guide/) · [8-K 重大公告指南](https://thesisee.com/zh/sec-8-k-guide/) · [中概股 20-F / 6-K 指南](https://thesisee.com/zh/20-f-6-k-guide/) · [持见如何核验 SEC 原文](https://thesisee.com/zh/how-we-verify/)
+- **真实美股 SEC 复核案例库（5 家公司）**：[全部案例库](https://thesisee.com/zh/cases/) · [NVDA](https://thesisee.com/zh/nvda-research-case/) · [MRVL](https://thesisee.com/zh/mrvl-research-case/) · [TSLA](https://thesisee.com/zh/tsla-research-case/) · [PLTR](https://thesisee.com/zh/pltr-research-case/) · [CRM](https://thesisee.com/zh/crm-research-case/)
+- **如何与笔记/表格或通用 AI 对话搭配使用**：[对比笔记或表格](https://thesisee.com/zh/thesisee-vs-notes/) · [对比 ChatGPT 与 NotebookLM](https://thesisee.com/zh/thesisee-vs-chatgpt-notebooklm/) · [对比数据平台](https://thesisee.com/zh/thesisee-vs-data-platforms/)
 
 ---
 

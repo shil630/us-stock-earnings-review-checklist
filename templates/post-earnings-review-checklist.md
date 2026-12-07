@@ -12,7 +12,7 @@
 | :--- | :--- | :--- | :--- |
 | **业绩新闻稿** | 本期核心数字、管理层摘要、业绩指引 | 篇幅短，常用“调整后”（非 GAAP）口径；附注与风险披露不完整 | 发起财报复核时可直接读取随 8-K 提交的业绩公告 |
 | **电话会（纪要或逐字稿）** | 管理层如何解释需求、成本和指引，分析师追问了什么 | 多为口头表述，不是 SEC 申报文件；来源与完整性需要自己确认 | 粘贴关键段落作为事件材料，注明来源与日期 |
-| **10-Q / 10-K（季报 / 年报）** | 完整的管理层讨论与分析（MD&A）、财务报表及附注、风险因素 | 篇幅长；10-K 含经审计的财务报表；提交时间可能晚于新闻稿 | 对最新一期发起财报复核，对照原文逐条核对 |
+| **10-Q / 10-K / 20-F（季报 / 年报）** | 完整的管理层讨论与分析（MD&A）、财务报表及附注、风险因素 | 篇幅长；10-K / 20-F 含经审计的财务报表；提交时间可能晚于新闻稿 | 对最新一期发起财报复核，对照原文逐条核对 |
 
 ### 两个容易被忽略的口径提醒
 
@@ -93,8 +93,9 @@
 
 ## 在线版本与真实案例
 
-- 在线打印版 / 另存 PDF：<https://thesisee.com/templates/#template-earnings>
-- 完整指南：《[财报发布后，怎么复核你的投资假设](https://thesisee.com/post-earnings-review-checklist/)》
-- 真实示例（TSLA 2026 Q3 10-Q 逐条复核）：<https://thesisee.com/tsla-research-case/>
+- 在线打印版 / 另存 PDF：<https://thesisee.com/zh/templates/#template-earnings>
+- 完整指南：《[财报发布后，怎么复核你的投资假设](https://thesisee.com/zh/post-earnings-review-checklist/)》
+- 核验方法：[持见如何核验 SEC 原文](https://thesisee.com/zh/how-we-verify/)
+- 真实案例库（NVDA / MRVL / TSLA / PLTR / CRM）：<https://thesisee.com/zh/cases/>
 
 > 仅用于说明研究方法，不构成投资建议或证券推荐。分析供参考，判断由你确认。

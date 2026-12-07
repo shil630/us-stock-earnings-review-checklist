@@ -37,7 +37,7 @@ What do you expect to change in the business, and what evidence would change you
 
 | Part of the thesis | Write down | Where to look |
 | --- | --- | --- |
-| Business change | The condition or behavior you expect to persist | Business updates, risk factors, or Management's Discussion and Analysis (MD&A) |
+| Business change | The condition or behavior you expect to persist | Business updates, risk factors, or Management's Discussion and Analysis |
 | Mechanism | How the change would affect revenue, costs, or another business outcome | MD&A on operating results, segment disclosures, or related notes |
 | Observable result | A metric or disclosure that could support or challenge the claim | Financial statements, notes, or clearly defined operating metrics |
 
@@ -45,6 +45,6 @@ If more existing software customers adopt a paid add-on, revenue per customer co
 
 Choose a review window that fits the business and its seasonality. Keep the original wording and log any changes with their date, source, and reason.
 
-[How to write a testable investment thesis](https://thesisee.com/investment-thesis-guide/)
+[How to write a testable investment thesis](https://thesisee.com/investment-thesis-guide/) · [How to set thesis invalidation criteria](https://thesisee.com/thesis-invalidation-guide/) · [All SEC case studies](https://thesisee.com/cases/)
 
 For research and recordkeeping. This template does not constitute investment advice.

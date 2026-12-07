@@ -78,8 +78,8 @@
 
 ## 在线版本与扩展阅读
 
-- 在线打印版 / 另存 PDF：<https://thesisee.com/templates/#template-thesis>
-- 完整指南：《[投资假设怎么写](https://thesisee.com/investment-hypothesis-guide/)》
-- 完整指南：《[投资假设的反面条件怎么写](https://thesisee.com/hypothesis-invalidation-guide/)》
+- 在线打印版 / 另存 PDF：<https://thesisee.com/zh/templates/#template-thesis>
+- 完整指南：《[投资假设怎么写](https://thesisee.com/zh/investment-hypothesis-guide/)》
+- 完整指南：《[投资假设的反面条件怎么写](https://thesisee.com/zh/hypothesis-invalidation-guide/)》
 
 > 仅用于说明研究方法，不构成投资建议或证券推荐。分析供参考，判断由你确认。

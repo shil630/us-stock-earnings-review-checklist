@@ -10,7 +10,7 @@ Start with the thesis you wrote before earnings. Review each part of it against 
 | --- | --- |
 | Earnings release, often furnished with Form 8-K | Reported highlights, guidance, and any reconciliation between adjusted and GAAP measures |
 | Earnings call or transcript | Management's explanations and plans. Note the speaker, date, and transcript source. |
-| Form 10-Q or 10-K | Financial statements and notes, segment results, risks, and Management's Discussion and Analysis (MD&A) |
+| Form 10-Q or 10-K | Financial statements and notes, segment results, risks, and Management's Discussion and Analysis |
 
 Use the 10-Q or 10-K for detailed verification once available. An initial review based on a release can remain provisional until you can check the period's filing.
 
@@ -54,6 +54,6 @@ Use the 10-Q or 10-K for detailed verification once available. An initial review
 
 Use **Unrelated** when the disclosure has no bearing on the pillar. Use **Needs verification** when it bears on the pillar but leaves a key fact or explanation unresolved.
 
-[SEC EDGAR filings](https://www.sec.gov/edgar/search/) · [Complete earnings review guide](https://thesisee.com/post-earnings-review-checklist/) · [Worked 10-Q example](https://thesisee.com/tsla-research-case/)
+[SEC EDGAR filings](https://www.sec.gov/edgar/search/) · [Complete earnings review guide](https://thesisee.com/post-earnings-review-checklist/) · [How we verify filings](https://thesisee.com/how-we-verify/) · [All SEC case studies](https://thesisee.com/cases/) · [TSLA 10-Q case](https://thesisee.com/tsla-research-case/) · [PLTR 10-Q case](https://thesisee.com/pltr-research-case/) · [CRM 10-Q case](https://thesisee.com/crm-research-case/)
 
 For research and recordkeeping. This checklist does not constitute investment advice.

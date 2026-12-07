@@ -97,7 +97,8 @@ SEC 只要求在财年的前三个季度提交 10-Q，第四季度的经营情�
 
 ## 在线版本与交互演示
 
-- 完整指南网页版：<https://thesisee.com/10-k-10-q-guide/>
-- 在线交互演示（免注册体验 10-Q 原文逐条复核）：<https://thesisee.com/>
+- 完整指南网页版：<https://thesisee.com/zh/10-k-10-q-guide/>
+- 中概股与海外发行人 20-F / 6-K 指南：<https://thesisee.com/zh/20-f-6-k-guide/>
+- 在线交互演示（免注册体验 10-Q 原文逐条复核）：<https://thesisee.com/zh/>
 
 > 仅用于说明研究方法，不构成投资建议或证券推荐。分析供参考，判断由你确认。
